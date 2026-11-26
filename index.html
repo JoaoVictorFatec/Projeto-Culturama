@@ -110,9 +110,28 @@
                     <option value="samba">Samba</option>
                     <option value="sertanejo">Sertanejo</option>
                 </datalist>
-
+            
                 <label for="userColor">Cor favorita</label>
                 <input type="color" name="userFavoriteColor" id="userColor">
+            </fieldset>
+            <fieldset>
+                <legend>Opinião</legend>
+                <p>Satisfação:</p>
+
+                <input id="reallyGood" type="radio" name="userSatisfation" value="reallyGood">
+                <label for="reallyGood">Ótimo</label>
+
+                <input id="good" type="radio" name="userSatisfation" value="good">
+                <label for="good">Bom</label>
+
+                <input id="regular" type="radio" name="userSatisfation" value="regular">
+                <label for="regular">Regular</label>
+
+                <input id="bad" type="radio" name="userSatisfation" value="bad">
+                <label for="bad">Ruim</label>
+
+                <label for="comments">Comentário:</label>
+                <textarea id="comments" name="userComments" placeholder="Escreva seu comentario aqui..."></textarea>
             </fieldset>
             <button type="submit">Enviar</button>
         </form>
