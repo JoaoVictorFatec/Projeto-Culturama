@@ -133,7 +133,17 @@
                 <label for="comments">Comentário:</label>
                 <textarea id="comments" name="userComments" placeholder="Escreva seu comentario aqui..."></textarea>
             </fieldset>
+            <fieldset>
+                <legend>Confirmações</legend>
+                
+                <input type="checkbox" name="userLGPDInfo" id="userLGPD" value="confirmed" required>
+                <label for="userLGPD">Eu aceito participar da pesquisa</label>
+
+                <input type="checkbox" name="userGetResult" id="userResult" value="confirmedEmail">
+                <label for="userResult">Desejo receber informações pelo email</label>
+            </fieldset>
             <button type="submit">Enviar</button>
+            <button type="reset">Resetar</button>
         </form>
     </section>
 </body>
