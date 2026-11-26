@@ -14,39 +14,39 @@
         <form action="" method="get">
             <fieldset>
                 <legend>Dados Pessoais</legend>
-                <label for="Username">Nome</label>
-                <input type="text" name="Username" required>
+                <label for="username">Nome</label>
+                <input id="username" type="text" name="Username" required>
                 
                 <label for="age">Idade</label>
-                <input type="number" name="age" min="12" max="100" required>
+                <input id="age" type="number" name="age" min="12" max="100" required>
                 
-                <label for="birthDate">Data de Nascimento</label>
-                <input type="date" name="birthDate">
+                <label for="birth">Data de Nascimento</label>
+                <input id="birth" type="date" name="birthDate">
 
-                <label for="UserEmail">Email</label>
-                <input type="email" name="UserEmail" required>
+                <label for="email">Email</label>
+                <input id="email" type="email" name="UserEmail" required>
 
-                <label for="UserPhoneNumber">Telefone</label>
-                <input type="tel" name="UserPhoneNumber" pattern="[0-9]{11}" placeholder="DD + Sem espaços ou hífen">
+                <label for="phoneNumber">Telefone</label>
+                <input id="phoneNumber" type="tel" name="UserPhoneNumber" pattern="[0-9]{11}" placeholder="DD + Sem espaços ou hífen">
                 
-                <label for="UserImage">Upload de foto</label>
-                <input type="file" accept="image/*" name="UserImage">
+                <label for="image">Upload de foto</label>
+                <input id="image" type="file" accept="image/*" name="UserImage">
             </fieldset>
 
             <fieldset>
                 <legend>Perfil</legend>
                 <p>Gênero:</p>
-                <input type="radio" name="userGender" value="Feminino">
-                <label for="userGender">Feminino</label>
+                <input id="fem" type="radio" name="userGender" value="Feminino">
+                <label for="fem">Feminino</label>
 
-                <input type="radio" name="userGender" value="Masculino">
-                <label for="userGender">Masculino</label>
+                <input id="masc" type="radio" name="userGender" value="Masculino">
+                <label for="masc">Masculino</label>
 
-                <input type="radio" name="userGender" value="notInformed">
-                <label for="userGender">Prefiro não informar</label>
+                <input id="noInformation" type="radio" name="userGender" value="notInformed">
+                <label for="noInformation">Prefiro não informar</label>
 
                 <label for="MaritalStatus">Estado cívil:</label>
-                <select name="MaritalStatus">
+                <select id="MaritalStatus" name="MaritalStatus">
                     <option value="notInformed">Selecione as opções:</option>
                     <option value="casado">Casado</option>
                     <option value="solteiro">Solteiro</option>
@@ -54,7 +54,7 @@
                     <option value="estável">União estável</option>
                 </select>
                 <label for="States">Estado:</label>
-                <select name="States" required>
+                <select id="States" name="States" required>
                     <option value="acre">Acre</option>
                     <option value="alagoas">Alagoas</option>
                     <option value="amapá">Amapá</option>
@@ -83,10 +83,37 @@
                     <option value="tocantins">Tocantins</option>
                 </select>
 
-                <label for="City">Cidade</label>
-                <input type="text" name="City">
+                <label for="city">Cidade</label>
+                <input id="city" type="text" name="City">
             </fieldset>
+            <fieldset>
+                <legend>Hábitos</legend>
+                <p>Redes Socias:</p>
 
+                <label for="insta">Instagram</label>
+                <input id="insta" type="checkbox" name="socials" value="instagram">
+
+                <label for="face">Facebook</label>
+                <input id="face" type="checkbox" name="socials" value="facebook">
+
+                <label for="x">Twitter</label>
+                <input id="x" type="checkbox" name="socials" value="twitter">
+
+                <label for="linkedin">Linkedin</label>
+                <input id="linkedin" type="checkbox" name="socials" value="linkedin">
+            
+                <label for="musicStyles">Estilo Musical:</label>
+                <input list="styleTypes" id="musicStyles" type="text" name="userMusicStyles">
+                <datalist id="styleTypes">
+                    <option value="rock">Rock</option>
+                    <option value="pop">Pop</option>
+                    <option value="samba">Samba</option>
+                    <option value="sertanejo">Sertanejo</option>
+                </datalist>
+
+                <label for="userColor">Cor favorita</label>
+                <input type="color" name="userFavoriteColor" id="userColor">
+            </fieldset>
             <button type="submit">Enviar</button>
         </form>
     </section>
