@@ -1,0 +1,10 @@
+h1 {
+    font-family: "Fjalla One", sans-serif;
+    font-size: 3rem;
+    text-align: center;
+    justify-content: center;
+}
+
+main {
+    margin: 0 auto;
+}
